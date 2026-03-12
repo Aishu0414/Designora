@@ -20,7 +20,7 @@ android {
         // AI API – set real values in local.properties
         buildConfigField("String", "CF_ACCOUNT_ID", project.findProperty("CF_ACCOUNT_ID")?.toString()?.let { "\"$it\"" } ?: "\"\"")
         buildConfigField("String", "CF_API_TOKEN", project.findProperty("CF_API_TOKEN")?.toString()?.let { "\"$it\"" } ?: "\"\"")
-        val serverIp = project.findProperty("SERVER_IP")?.toString() ?: "192.168.1.3"
+        val serverIp = project.findProperty("SERVER_IP")?.toString() ?: "172.20.10.5"
         buildConfigField("String", "BASE_URL", "\"http://$serverIp/interiordesign/\"")
     }
 
